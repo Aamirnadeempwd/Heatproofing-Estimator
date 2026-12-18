@@ -32,12 +32,12 @@
   "p2_variants": [
     {
       "id": "var_special",
-      "name": "سپیشل کوالٹی",
+      "name": "Premium",
       "price": 2500
     },
     {
       "id": "var_super",
-      "name": "سپر فیس",
+      "name": "Standard",
       "price": 2000
     }
   ],
